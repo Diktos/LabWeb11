@@ -1,0 +1,14 @@
+@mixin block-size($w, $h, $bg) {
+    width: $w;
+    height: $h;
+    background-color: $bg;
+    border: 1px solid black;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.box-5 { @include block-size(500px, 250px, steelblue); }
+.box-4 { @include block-size(420px, 200px, limegreen); }
+.box-3 { @include block-size(340px, 150px, skyblue); }
+.box-2 { @include block-size(260px, 100px, orange); }
+.box-1 { @include block-size(180px, 60px, indianred); }

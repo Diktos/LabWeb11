@@ -1,0 +1,28 @@
+.alert {
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid;
+  border-radius: 4px;
+}
+.alert-success {
+  background-color: #a0d6a0;
+  color: #48a548;
+  border-color: #5cb85c;
+}
+.alert-info {
+  background-color: #9cd9eb;
+  color: #2badd4;
+  border-color: #5bc0de;
+}
+.alert-warning {
+  background-color: #f5c684;
+  color: #dd8913;
+  border-color: #f0ad4e;
+}
+.alert-danger {
+  background-color: #e79290;
+  color: #c32f2a;
+  border-color: #d9534f;
+}
+
+/*# sourceMappingURL=task9.css.map */

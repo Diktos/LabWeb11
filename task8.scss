@@ -1,0 +1,17 @@
+@mixin string-concat($tag) {
+    &::after {
+        content: "This is the end of " + $tag;
+    }
+}
+
+div {
+    @include string-concat("div");
+}
+
+section {
+    @include string-concat("section");
+}
+
+p {
+    @include string-concat("p");
+}

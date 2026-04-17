@@ -1,0 +1,13 @@
+div::after {
+  content: "This is the end of div";
+}
+
+section::after {
+  content: "This is the end of section";
+}
+
+p::after {
+  content: "This is the end of p";
+}
+
+/*# sourceMappingURL=task8.css.map */

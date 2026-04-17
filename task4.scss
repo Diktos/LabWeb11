@@ -1,0 +1,9 @@
+$classes: "primary", "info", "success", "warning", "danger";
+$colors: steelblue, mediumseagreen, turquoise, orange, indianred;
+
+@each $class in $classes {
+    $i: index($classes, $class);
+    .#{$class} {
+        background-color: nth($colors, $i);
+    }
+}

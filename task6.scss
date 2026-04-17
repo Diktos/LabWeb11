@@ -1,0 +1,20 @@
+.table {
+    border-collapse: collapse;
+    background-color: skyblue;
+
+    th {
+        font-weight: bold;
+    }
+
+    td, th {
+        border: 1px solid darkblue;
+        padding: 10px;
+        text-align: center;
+    }
+
+    td {
+        a {
+            color: red;
+        }
+    }
+}
